@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>404 — Irene Reyes Carmona</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #0a0a0a;
+      color: #e5e5e5;
+      padding: 1.5rem;
+    }
+
+    .error {
+      text-align: center;
+      max-width: 480px;
+    }
+
+    .error__code {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 5rem;
+      font-weight: 700;
+      color: #22c55e;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .error__title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .error__description {
+      font-size: 0.875rem;
+      color: #737373;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .error__separator {
+      display: block;
+      width: 40px;
+      height: 1px;
+      background-color: #1f1f1f;
+      margin: 1.5rem auto;
+    }
+
+    .error__link {
+      display: inline-block;
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 0.875rem;
+      color: #22c55e;
+      text-decoration: none;
+      padding: 0.625rem 1.5rem;
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      border-radius: 6px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .error__link:hover {
+      background-color: rgba(34, 197, 94, 0.1);
+      border-color: rgba(34, 197, 94, 0.4);
+    }
+
+    .error__link:focus-visible {
+      outline: 2px solid #22c55e;
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .error__link {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="error" role="main">
+    <p class="error__code" aria-hidden="true">404</p>
+
+    <h1 class="error__title">Página no encontrada</h1>
+    <p class="error__description">
+      La ruta solicitada no existe en este sitio.
+    </p>
+
+    <span class="error__separator" aria-hidden="true"></span>
+
+    <h2 class="error__title">Page not found</h2>
+    <p class="error__description">
+      The requested path does not exist on this site.
+    </p>
+
+    <a href="/" class="error__link" aria-label="Volver al inicio — Back to home">
+      ← inicio / home
+    </a>
+  </main>
+</body>
+
+</html>

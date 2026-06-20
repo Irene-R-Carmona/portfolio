@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Irene Reyes Carmona — Desarrolladora Full Stack</title>
+
+  <meta name="description" content="Desarrolladora Full Stack con experiencia en producción en Viewnext (IBM). Java, Spring Boot, PHP, microservicios, Docker, CI/CD. Disponible para trabajo remoto o presencial en Extremadura.">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://irene-reyes-carmona.up.railway.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Irene Reyes Carmona — Desarrolladora Full Stack">
+  <meta property="og:description" content="Desarrolladora Full Stack con experiencia en producción en Viewnext (IBM). Java, Spring Boot, PHP, microservicios, Docker, CI/CD.">
+  <meta property="og:url" content="https://irene-reyes-carmona.up.railway.app/">
+
+  <meta name="theme-color" content="#0e0e0f">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Irene R. Carmona">
+
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e0e0f'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%2322c55e' text-anchor='middle'%3EIR%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<!--
+
+  Hola, ¿curioseando el código?
+
+  Si has llegado hasta aquí y te interesa hablar
+  de Java, Spring, microservicios o lo que sea:
+
+    reyescarmona.irene@gmail.com
+
+  El código completo del portfolio está en:
+
+    https://github.com/Irene-R-Carmona/portfolio
+
+  Saludos,
+  Irene
+
+-->
+
+<body data-availability="open">
+  <a href="#main" class="skip-link" data-i18n="nav.skip">Saltar al contenido</a>
+
+  <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
+    <div class="nav__inner">
+
+      <a href="#" class="nav__logo" aria-label="Inicio">
+        <span class="nav__logo-bracket" aria-hidden="true">&lt;</span>irene<span class="nav__logo-bracket" aria-hidden="true">/&gt;</span><span class="nav__logo-cursor" aria-hidden="true"></span>
+      </a>
+
+      <ul class="nav__links" id="nav-links" role="list">
+        <li>
+          <a href="#about" class="nav__link" data-section="about">
+            <span class="nav__link-number" aria-hidden="true">01.</span>
+            <span data-i18n="nav.about">sobre mí</span>
+          </a>
+        </li>
+        <li>
+          <a href="#stack" class="nav__link" data-section="stack">
+            <span class="nav__link-number" aria-hidden="true">02.</span>
+            <span data-i18n="nav.stack">stack</span>
+          </a>
+        </li>
+        <li>
+          <a href="#approach" class="nav__link" data-section="approach">
+            <span class="nav__link-number" aria-hidden="true">03.</span>
+            <span data-i18n="nav.approach">cómo trabajo</span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="nav__link" data-section="projects">
+            <span class="nav__link-number" aria-hidden="true">04.</span>
+            <span data-i18n="nav.projects">proyectos</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="nav__link" data-section="contact">
+            <span class="nav__link-number" aria-hidden="true">05.</span>
+            <span data-i18n="nav.contact">contacto</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav__right">
+        <div class="nav__lang" role="group" aria-label="Selector de idioma">
+          <button class="nav__lang-btn nav__lang-btn--active" id="lang-es" data-lang="es" aria-label="Ver en español" aria-pressed="true">ES</button>
+          <span class="nav__lang-separator" aria-hidden="true">|</span>
+          <button class="nav__lang-btn" id="lang-en" data-lang="en" aria-label="View in English" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav__hamburger-line" aria-hidden="true"></span>
+          <span class="nav__hamburger-line" aria-hidden="true"></span>
+          <span class="nav__hamburger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-menu" aria-hidden="true">
+    <a href="#about" class="nav__mobile-link" data-i18n="nav.about">sobre mí</a>
+    <a href="#stack" class="nav__mobile-link" data-i18n="nav.stack">stack</a>
+    <a href="#approach" class="nav__mobile-link" data-i18n="nav.approach">cómo trabajo</a>
+    <a href="#projects" class="nav__mobile-link" data-i18n="nav.projects">proyectos</a>
+    <a href="#contact" class="nav__mobile-link" data-i18n="nav.contact">contacto</a>
+  </div>
+
+  <main id="main" class="main">
+
+    <section class="hero" id="hero" aria-label="Presentación">
+      <div class="container">
+        <div class="hero__inner">
+
+          <div class="hero__content">
+            <div class="hero__badge hero__intro-item" role="status">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              <span class="hero__badge-text" data-i18n="hero.badge.open">disponible para trabajar</span>
+            </div>
+
+            <h1 class="hero__title hero__intro-item" data-i18n-rich="hero.title">
+              Resuelvo problemas reales escribiendo código que <strong>funciona.</strong>
+            </h1>
+
+            <p class="hero__subtitle hero__intro-item">
+              <span class="hero__subtitle-primary" data-i18n="hero.subtitle.primary">Desarrolladora Full Stack · Java · Spring Boot · PHP</span>
+              <span class="hero__subtitle-secondary" data-i18n="hero.subtitle.secondary">Experiencia en producción en VIEWNEXT (Grupo IBM). Remoto o presencial en Extremadura.</span>
+            </p>
+
+            <div class="hero__ctas hero__intro-item">
+              <a href="#projects" class="btn btn--primary" data-i18n="hero.cta.primary">Ver proyectos</a>
+              <a href="#contact" class="btn btn--secondary" data-i18n="hero.cta.secondary">Contactar</a>
+            </div>
+          </div>
+
+          <div class="hero__terminal hero__intro-item" role="img" aria-label="Estado técnico: disponible, localización Cáceres, stack Java Spring Boot PHP, 590 tests pasando">
+            <div class="terminal__header">
+              <div class="terminal__dots" aria-hidden="true">
+                <span class="terminal__dot terminal__dot--red"></span>
+                <span class="terminal__dot terminal__dot--yellow"></span>
+                <span class="terminal__dot terminal__dot--green"></span>
+              </div>
+              <span class="terminal__title">status.json</span>
+            </div>
+            <div class="terminal__body" aria-hidden="true">
+              <div class="terminal__line">
+                <span class="terminal__prompt">$</span>
+                <span class="terminal__cmd terminal__cmd--typed">cat status.json</span>
+              </div>
+              <div class="terminal__json">
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output terminal__output--punct">{</span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"status"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--str">"available"</span><span class="terminal__output--punct">,</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"location"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--str">"Cáceres, ES"</span><span class="terminal__output--punct">,</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"stack"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--punct">[</span><span class="terminal__output--str">"Java"</span><span class="terminal__output--punct">,</span> <span class="terminal__output--str">"Spring Boot"</span><span class="terminal__output--punct">,</span> <span class="terminal__output--str">"PHP"</span><span class="terminal__output--punct">],</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"last_deploy"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--str">"Komorebi Café → Railway"</span><span class="terminal__output--punct">,</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"tests"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--str">"590 passing"</span><span class="terminal__output--punct">,</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output">&nbsp;&nbsp;<span class="terminal__output--key">"coverage"</span><span class="terminal__output--punct">:</span> <span class="terminal__output--str">"≥80%"</span></span>
+                </div>
+                <div class="terminal__line terminal__json-line">
+                  <span class="terminal__output terminal__output--punct">}</span>
+                </div>
+                <div class="terminal__line terminal__json-line terminal__line--last">
+                  <span class="terminal__prompt">$</span>
+                  <span class="terminal__cursor" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <a href="#now" class="hero__scroll-hint" aria-label="Ir a la siguiente sección">
+          <span class="hero__scroll-hint-text" data-i18n="hero.scroll">scroll</span>
+          <span class="hero__scroll-hint-arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--compact" id="now" aria-labelledby="now-heading">
+      <div class="container">
+        <div class="now reveal">
+          <header class="now__header">
+            <span class="now__label" data-i18n="now.label">Ahora</span>
+            <time class="now__updated" id="now-updated" data-i18n="now.updated">
+              Actualizado Jun 2026
+            </time>
+          </header>
+          <h2 class="sr-only" id="now-heading">Actividad actual</h2>
+          <ul class="now__list" role="list">
+            <li class="now__item" data-i18n="now.item1">Recién terminada la formación dual en Viewnext (Jun 2026)</li>
+            <li class="now__item" data-i18n="now.item2">Buscando incorporación en equipos donde el código resuelva problemas reales</li>
+            <li class="now__item" data-i18n="now.item3">Profundizando en arquitecturas distribuidas y patrones de microservicios</li>
+            <li class="now__item" data-i18n="now.item4">Trazando las bases de un proyecto colaborativo con compañeros</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <span class="section__label" data-i18n="about.label">01 — sobre mí</span>
+        <h2 class="section__title" id="about-heading" data-i18n="about.heading">Entiendo el sistema antes de tocar el código.</h2>
+        <div class="section__divider" aria-hidden="true"></div>
+
+        <div class="about__grid">
+          <div class="about__photo-wrapper reveal">
+            <img class="about__photo" src="assets/img/irene-reyes-carmona-profile.webp" alt="Foto de Irene Reyes Carmona, desarrolladora Full Stack" width="340" height="340" loading="eager" decoding="async">
+          </div>
+
+          <div class="about__text reveal">
+            <p class="about__paragraph" data-i18n-rich="about.p1">
+              Lo que más me gusta de la tecnología es <strong>resolver problemas que importan</strong>.
+              No me refiero solo a bugs o incidencias — me refiero a entender cómo funciona un sistema,
+              encontrar dónde falla y construir algo que lo mejore.
+            </p>
+            <p class="about__paragraph" data-i18n-rich="about.p2">
+              Eso lo he hecho toda mi carrera, aunque no siempre escribiendo código.
+              He elaborado documentación técnica para proyectos de edificación, diseñado redes de fibra óptica,
+              coordinado equipos multidisciplinares y trabajado íntegramente en inglés en un estudio de
+              arquitectura en <strong>Reino Unido</strong>. Cada sector me enseñó una forma distinta de
+              abordar lo mismo: un sistema complejo que alguien necesita que funcione.
+            </p>
+            <p class="about__paragraph" data-i18n-rich="about.p3">
+              Hoy eso lo hago con <strong>Java, Spring Boot, PHP</strong> y las herramientas que hagan falta.
+              Lo que me traje de todo lo anterior no es solo un listado de aptitudes — es una forma de pensar:
+              entender el problema antes de tocar el código, documentar las decisiones, saber que
+              el trabajo técnico solo tiene sentido si facilita el trabajo de otros.
+            </p>
+            <p class="about__paragraph" data-i18n-rich="about.p4">
+              Me interesa crecer en entornos donde <strong>el código resuelve problemas reales</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="prior reveal">
+          <h3 class="prior__heading" data-i18n="prior.heading">Antes de código</h3>
+          <ul class="prior__list" role="list">
+            <li class="prior__item">
+              <span class="prior__company">INCALEXA</span>
+              <span class="prior__role" data-i18n="prior.incalexa">Redes FTTH / FTTN</span>
+              <span class="prior__location">Cáceres</span>
+              <span class="prior__dates">2023–2025</span>
+            </li>
+            <li class="prior__item">
+              <span class="prior__company">ALARCÓN ARQUITECTOS</span>
+              <span class="prior__role" data-i18n="prior.alarcon">Documentación técnica</span>
+              <span class="prior__location">Cáceres</span>
+              <span class="prior__dates">2022</span>
+            </li>
+            <li class="prior__item">
+              <span class="prior__company">WIGHT ARCHITECTURE</span>
+              <span class="prior__role" data-i18n="prior.wight">Oficina técnica (EN)</span>
+              <span class="prior__location">Newport, UK</span>
+              <span class="prior__dates">2019</span>
+            </li>
+          </ul>
+        </div>
+
+        <article class="experience reveal" aria-label="Experiencia en Viewnext">
+          <div class="experience__accent" aria-hidden="true"></div>
+          <div class="experience__body">
+            <header class="experience__header">
+              <div>
+                <h3 class="experience__company">VIEWNEXT <span class="experience__company-sub">— Grupo IBM</span></h3>
+                <p class="experience__role" data-i18n="exp.role">Software Developer · Formación Dual</p>
+              </div>
+              <div class="experience__meta">
+                <time class="experience__dates" data-i18n="exp.dates">Feb 2026 – Jun 2026</time>
+                <p class="experience__location">Cáceres, España</p>
+              </div>
+            </header>
+
+            <div class="experience__projects">
+              <div class="experience__project">
+                <h4 class="experience__project-title" data-i18n="exp.p1.title">Proyecto 1 — Aplicativo en producción (sector asegurador)</h4>
+                <ul class="experience__list">
+                  <li class="experience__item" data-i18n="exp.p1.item1">
+                    Analicé y resolví incidencias sobre una aplicación Java monolito en producción,
+                    trabajando directamente sobre código empresarial real en el sector asegurador.
+                  </li>
+                  <li class="experience__item" data-i18n="exp.p1.item2">
+                    Ejecuté pruebas funcionales para validar correcciones en entorno productivo.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="experience__project">
+                <h4 class="experience__project-title" data-i18n="exp.p2.title">Proyecto 2 — Arquitectura de microservicios</h4>
+                <ul class="experience__list">
+                  <li class="experience__item" data-i18n-rich="exp.p2.item1">
+                    Diseñé y desarrollé una API REST con <strong>6 microservicios independientes</strong>
+                    usando Spring Boot 4, Spring Cloud Gateway, Eureka, Redis y Docker Compose
+                    con 15 servicios orquestados.
+                  </li>
+                  <li class="experience__item" data-i18n-rich="exp.p2.item2">
+                    Implementé autenticación <strong>JWT stateless con RBAC</strong> y pipeline CI/CD
+                    completo con Jenkins, GitHub Actions y SonarQube.
+                  </li>
+                  <li class="experience__item" data-i18n-rich="exp.p2.item3">
+                    Documenté 27 Architecture Decision Records (ADRs) y mantuve
+                    <strong>≥80% de cobertura</strong> de tests con JaCoCo en los 590 tests del proyecto.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="education reveal">
+          <span class="section__label" data-i18n="edu.label">Formación</span>
+          <ol class="timeline" role="list" aria-label="Trayectoria formativa">
+            <li class="timeline__item">
+              <div class="timeline__dot timeline__dot--active" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <time class="timeline__dates">2024 – 2026</time>
+                <h3 class="timeline__degree" data-i18n="edu.daw">Grado Superior en Desarrollo de Aplicaciones Web</h3>
+                <p class="timeline__center">IES Ágora · Cáceres</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <time class="timeline__dates">2022 – 2023</time>
+                <h3 class="timeline__degree" data-i18n="edu.bim">Máster FP en Modelado de la Información en la Construcción (BIM)</h3>
+                <p class="timeline__center">IES Universidad Laboral · Cáceres</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <time class="timeline__dates">2017 – 2019</time>
+                <h3 class="timeline__degree" data-i18n="edu.building">Grado Superior en Proyectos de Edificación</h3>
+                <p class="timeline__center">IES Universidad Laboral · Cáceres</p>
+              </div>
+            </li>
+          </ol>
+
+          <ul class="certs" role="list" aria-label="Certificaciones">
+            <li class="certs__badge" data-i18n="cert.html">HTML &amp; CSS 1-2 · Google</li>
+            <li class="certs__badge" data-i18n="cert.js">JavaScript Essentials 1-2 · Cisco</li>
+            <li class="certs__badge" data-i18n="cert.python">Python Essentials 1-2 · Cisco</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section section--alt" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <span class="section__label" data-i18n="stack.label">02 — tech stack</span>
+        <h2 class="section__title" id="stack-heading" data-i18n="stack.heading">Tecnologías que uso de verdad.</h2>
+        <p class="section__subtitle" data-i18n="stack.subtitle">
+          Solo incluyo tecnologías que he usado en proyectos reales.
+          Los niveles reflejan mi nivel real de confianza con cada una.
+        </p>
+
+        <div class="stack reveal" data-reveal-stagger>
+          <div class="stack__category">
+            <h3 class="stack__category-title" data-i18n="stack.cat.backend">Backend</h3>
+            <ul class="stack__tags" role="list">
+              <li class="stack__tag" data-level="daily">Java</li>
+              <li class="stack__tag" data-level="daily">API REST</li>
+              <li class="stack__tag" data-level="daily">PHP</li>
+              <li class="stack__tag" data-level="strong">Spring Boot</li>
+              <li class="stack__tag" data-level="strong">Spring Security</li>
+              <li class="stack__tag" data-level="strong">Spring Data JPA</li>
+              <li class="stack__tag" data-level="strong">Microservicios</li>
+              <li class="stack__tag" data-level="learning">Spring Cloud</li>
+              <li class="stack__tag" data-level="learning">OpenFeign</li>
+              <li class="stack__tag" data-level="learning">Resilience4j</li>
+            </ul>
+          </div>
+
+          <div class="stack__category">
+            <h3 class="stack__category-title" data-i18n="stack.cat.frontend">Frontend</h3>
+            <ul class="stack__tags" role="list">
+              <li class="stack__tag" data-level="daily">HTML5</li>
+              <li class="stack__tag" data-level="daily">CSS3</li>
+              <li class="stack__tag" data-level="daily">JavaScript</li>
+              <li class="stack__tag" data-level="strong">Alpine.js</li>
+            </ul>
+          </div>
+
+          <div class="stack__category">
+            <h3 class="stack__category-title" data-i18n="stack.cat.db">Base de datos</h3>
+            <ul class="stack__tags" role="list">
+              <li class="stack__tag" data-level="daily">MySQL</li>
+              <li class="stack__tag" data-level="daily">SQL</li>
+              <li class="stack__tag" data-level="daily">Redis</li>
+              <li class="stack__tag" data-level="learning">Flyway</li>
+            </ul>
+          </div>
+
+          <div class="stack__category">
+            <h3 class="stack__category-title" data-i18n="stack.cat.devops">DevOps &amp; Metodología</h3>
+            <ul class="stack__tags" role="list">
+              <li class="stack__tag" data-level="daily">Docker</li>
+              <li class="stack__tag" data-level="daily">Docker Compose</li>
+              <li class="stack__tag" data-level="daily">Git</li>
+              <li class="stack__tag" data-level="daily">GitHub Actions</li>
+              <li class="stack__tag" data-level="daily">Scrum</li>
+              <li class="stack__tag" data-level="daily">OpenAPI / Swagger</li>
+              <li class="stack__tag" data-level="daily">Railway</li>
+              <li class="stack__tag" data-level="daily">SonarQube</li>
+              <li class="stack__tag" data-level="strong">Jenkins</li>
+            </ul>
+          </div>
+
+          <div class="stack__category">
+            <h3 class="stack__category-title" data-i18n="stack.cat.testing">Testing &amp; Calidad</h3>
+            <ul class="stack__tags" role="list">
+              <li class="stack__tag" data-level="daily">JUnit 5</li>
+              <li class="stack__tag" data-level="daily">Mockito</li>
+              <li class="stack__tag" data-level="daily">MockMvc</li>
+              <li class="stack__tag" data-level="daily">PHPUnit</li>
+              <li class="stack__tag" data-level="strong">JaCoCo</li>
+              <li class="stack__tag" data-level="strong">Playwright</li>
+              <li class="stack__tag" data-level="strong">PHPStan</li>
+              <li class="stack__tag" data-level="learning">Python</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stack__legend reveal" role="list" aria-label="Leyenda de niveles">
+          <div class="stack__legend-item" role="listitem">
+            <span class="stack__legend-dot stack__legend-dot--daily" aria-hidden="true"></span>
+            <span data-i18n="stack.legend.daily">Uso diario — total confianza</span>
+          </div>
+          <div class="stack__legend-item" role="listitem">
+            <span class="stack__legend-dot stack__legend-dot--strong" aria-hidden="true"></span>
+            <span data-i18n="stack.legend.strong">Uso regular — cómoda con documentación</span>
+          </div>
+          <div class="stack__legend-item" role="listitem">
+            <span class="stack__legend-dot stack__legend-dot--learning" aria-hidden="true"></span>
+            <span data-i18n="stack.legend.learning">En formación</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <span class="section__label" data-i18n="approach.label">03 — cómo trabajo</span>
+        <h2 class="section__title" id="approach-heading" data-i18n="approach.heading">Mis principios de trabajo.</h2>
+        <p class="section__subtitle" data-i18n="approach.subtitle">
+          Cada principio es verificable en mis repositorios públicos.
+        </p>
+
+        <ul class="approach__list reveal" role="list" data-reveal-stagger>
+          <li class="approach__item">
+            <div class="approach__icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="assets/icons/sprite.svg#icon-check"></use>
+              </svg>
+            </div>
+            <div class="approach__content">
+              <h3 class="approach__principle" data-i18n="approach.p1.title">Documento cada decisión técnica</h3>
+              <p class="approach__proof" data-i18n="approach.p1.proof">27 Architecture Decision Records en el Generador de Exámenes — cada elección arquitectónica justificada por escrito.</p>
+            </div>
+          </li>
+          <li class="approach__item">
+            <div class="approach__icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="assets/icons/sprite.svg#icon-check"></use>
+              </svg>
+            </div>
+            <div class="approach__content">
+              <h3 class="approach__principle" data-i18n="approach.p2.title">Testeo antes de entregar</h3>
+              <p class="approach__proof" data-i18n="approach.p2.proof">590 tests con ≥80% de cobertura (JaCoCo) en Java, PHPUnit + Playwright en PHP. El build falla si no se alcanza el mínimo.</p>
+            </div>
+          </li>
+          <li class="approach__item">
+            <div class="approach__icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="assets/icons/sprite.svg#icon-check"></use>
+              </svg>
+            </div>
+            <div class="approach__content">
+              <h3 class="approach__principle" data-i18n="approach.p3.title">Sigo estándares establecidos</h3>
+              <p class="approach__proof" data-i18n="approach.p3.proof">PSR-7, PSR-14 y PSR-15 en Komorebi. RFC 7807 para errores y OpenAPI 3.0 para documentación en la API de exámenes.</p>
+            </div>
+          </li>
+          <li class="approach__item">
+            <div class="approach__icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="assets/icons/sprite.svg#icon-check"></use>
+              </svg>
+            </div>
+            <div class="approach__content">
+              <h3 class="approach__principle" data-i18n="approach.p4.title">Pienso en quien mantiene el código después</h3>
+              <p class="approach__proof" data-i18n="approach.p4.proof">Código limpio aprendido en Viewnext sobre un monolito real en producción. Naming descriptivo, separación de responsabilidades, documentación Javadoc y PHPDoc.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <span class="section__label" data-i18n="projects.label">04 — proyectos</span>
+        <h2 class="section__title" id="projects-heading" data-i18n="projects.heading">Proyectos en producción y código abierto.</h2>
+        <p class="section__subtitle" data-i18n="projects.subtitle">
+          Repositorios públicos con su contexto, decisiones técnicas y métricas reales.
+        </p>
+
+        <article class="featured reveal" aria-label="Proyecto destacado — Generador de Exámenes API">
+          <div class="featured__accent" aria-hidden="true"></div>
+          <div class="featured__inner">
+
+            <div class="featured__diagram" role="img" aria-label="Diagrama simplificado de la arquitectura de microservicios — diagrama completo disponible en el repositorio">
+              <pre class="diagram__pre">
+  Client
+     ↓
+  <span class="diagram__highlight">Gateway</span> (:80)
+  Spring Cloud + Resilience4j
+     ↓
+  <span class="diagram__highlight">Discovery</span> (:8761)
+  Eureka Server
+     ↓
+┌──────────┬──────────┬──────────┐
+│<span class="diagram__highlight"> Identity </span>│<span class="diagram__highlight"> Catalog  </span>│<span class="diagram__highlight">  Exams   </span>│
+│  :8081   │  :8082   │  :8083   │
+│  MySQL   │  MySQL   │  MySQL   │
+└──────────┴──────────┴──────────┘
+     ↑
+  <span class="diagram__highlight">Redis</span> — JWT Blacklist
+         + Rate Limiter</pre>
+            </div>
+
+            <div class="featured__content">
+              <span class="featured__badge" data-i18n="projects.viewnext.badge">Proyecto Real · VIEWNEXT (IBM)</span>
+
+              <h3 class="featured__title" data-i18n="projects.viewnext.title">Generador de Exámenes API</h3>
+
+              <p class="featured__desc" data-i18n="projects.viewnext.desc">
+                API REST de gestión de exámenes tipo test construida con arquitectura de microservicios
+                completa durante la formación dual en VIEWNEXT. Evolucionó en 4 sprints documentados:
+                de CRUD monolítico a 6 microservicios production-ready.
+              </p>
+
+              <ol class="sprints" role="list" aria-label="Evolución del proyecto por sprints">
+                <li class="sprints__item sprints__item--done">
+                  <span class="sprints__number" aria-hidden="true">S1</span>
+                  <span class="sprints__label" data-i18n="sprint.s1">CRUD + Roles</span>
+                </li>
+                <li class="sprints__item sprints__item--done">
+                  <span class="sprints__number" aria-hidden="true">S2</span>
+                  <span class="sprints__label" data-i18n="sprint.s2">JWT + Permisos + Incidencias</span>
+                </li>
+                <li class="sprints__item sprints__item--done">
+                  <span class="sprints__number" aria-hidden="true">S3</span>
+                  <span class="sprints__label" data-i18n="sprint.s3">Docker + CI/CD + 2 servicios</span>
+                </li>
+                <li class="sprints__item sprints__item--done">
+                  <span class="sprints__number" aria-hidden="true">S4</span>
+                  <span class="sprints__label" data-i18n="sprint.s4">6 microservicios + Gateway + Redis</span>
+                </li>
+              </ol>
+
+              <div class="featured__contribution">
+                <span class="featured__contribution-label" data-i18n="projects.contribution.label">— Mi contribución</span>
+                <p class="featured__contribution-text" data-i18n="projects.viewnext.contribution">
+                  Diseño completo de la arquitectura de 6 microservicios, implementación de autenticación
+                  JWT stateless con RBAC, pipeline CI/CD con Jenkins y GitHub Actions, 27 Architecture
+                  Decision Records documentando cada decisión técnica, y suite de 590 tests con
+                  cobertura ≥80% verificada con JaCoCo.
+                </p>
+              </div>
+
+              <dl class="featured__metrics" aria-label="Métricas del proyecto">
+                <div class="featured__metric">
+                  <dd class="featured__metric-value">6</dd>
+                  <dt class="featured__metric-label" data-i18n="metrics.microservices">microservicios</dt>
+                </div>
+                <div class="featured__metric">
+                  <dd class="featured__metric-value featured__metric-value--accent">590</dd>
+                  <dt class="featured__metric-label" data-i18n="metrics.tests">tests GREEN</dt>
+                </div>
+                <div class="featured__metric">
+                  <dd class="featured__metric-value">≥80%</dd>
+                  <dt class="featured__metric-label" data-i18n="metrics.coverage">cobertura</dt>
+                </div>
+                <div class="featured__metric">
+                  <dd class="featured__metric-value">27</dd>
+                  <dt class="featured__metric-label" data-i18n="metrics.adrs">ADRs</dt>
+                </div>
+              </dl>
+
+              <ul class="chips" role="list" aria-label="Tecnologías usadas">
+                <li class="chips__item">Java 21</li>
+                <li class="chips__item">Spring Boot 4</li>
+                <li class="chips__item">Spring Cloud</li>
+                <li class="chips__item">Eureka</li>
+                <li class="chips__item">Gateway</li>
+                <li class="chips__item">Redis</li>
+                <li class="chips__item">JWT</li>
+                <li class="chips__item">Docker</li>
+                <li class="chips__item">Jenkins</li>
+                <li class="chips__item">JaCoCo</li>
+              </ul>
+
+              <div class="featured__links">
+                <a href="https://github.com/Irene-R-Carmona/generador-examenes-back" class="featured__link" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio del Generador de Exámenes en GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
+                  <span data-i18n="projects.link.repo">Ver repositorio</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal" aria-label="Proyecto Komorebi Café">
+            <div class="project-card__accent" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <header class="project-card__header">
+                <h3 class="project-card__title">Komorebi Café</h3>
+                <span class="project-card__status project-card__status--live" data-i18n="projects.status.live">● live</span>
+              </header>
+
+              <p class="project-card__desc" data-i18n="projects.komorebi.desc">
+                Plataforma full-stack para la gestión operativa de una cadena ficticia de catorce cafés
+                de temática japonesa. Framework MVC propio en PHP 8.4 sin Laravel ni Symfony,
+                Kitchen Display System en tiempo real vía SSE, RBAC con 7 roles y despliegue real en Railway.
+              </p>
+
+              <p class="project-card__metrics" data-i18n="projects.komorebi.metrics">
+                250+ rutas · 53 servicios · 95+ endpoints · 7 roles RBAC · WCAG 2.1 AA
+              </p>
+
+              <div class="project-card__challenge">
+                <strong data-i18n="projects.challenge.label">— El problema que resolví</strong>
+                <p data-i18n="projects.komorebi.challenge">
+                  Construir un framework MVC completo desde cero siguiendo PSR-7, PSR-14 y PSR-15
+                  sin apoyarme en Laravel ni Symfony — demostrando que entiendo lo que los frameworks
+                  hacen por debajo, no solo cómo usarlos.
+                </p>
+              </div>
+
+              <ul class="chips" role="list" aria-label="Tecnologías usadas">
+                <li class="chips__item">PHP 8.4</li>
+                <li class="chips__item">MySQL</li>
+                <li class="chips__item">Redis</li>
+                <li class="chips__item">SSE</li>
+                <li class="chips__item">Alpine.js</li>
+                <li class="chips__item">Docker</li>
+                <li class="chips__item">PHPUnit</li>
+                <li class="chips__item">Playwright</li>
+                <li class="chips__item">WCAG 2.1 AA</li>
+              </ul>
+
+              <footer class="project-card__links">
+                <a href="https://github.com/Irene-R-Carmona/komorebi" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver código de Komorebi en GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
+                  <span data-i18n="projects.link.repo">Repositorio</span>
+                </a>
+                <a href="https://komorebi.up.railway.app/" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver demo en vivo de Komorebi Café">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-external"></use></svg>
+                  <span data-i18n="projects.link.demo">Demo en vivo</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <article class="project-card reveal" aria-label="Proyecto colaborativo en fase de diseño">
+            <div class="project-card__accent" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <header class="project-card__header">
+                <h3 class="project-card__title" data-i18n="projects.collab.title">Plataforma de análisis académico</h3>
+                <span class="project-card__status project-card__status--wip" data-i18n="projects.collab.status">● en diseño</span>
+              </header>
+
+              <p class="project-card__desc" data-i18n="projects.collab.desc">
+                Explorando con dos compañeros la viabilidad de una plataforma de análisis
+                académico universitario sobre fuentes de datos públicos. Proyecto en fase
+                temprana: investigación previa completada, alcance en definición.
+              </p>
+
+              <p class="project-card__metrics" data-i18n="projects.collab.metrics">
+                3 personas · 27.000+ registros de asignaturas · series desde 2008
+              </p>
+
+              <div class="project-card__challenge">
+                <strong data-i18n="projects.collab.challenge.label">— Lo que estamos explorando</strong>
+                <p data-i18n="projects.collab.challenge">
+                  Responder con datos abiertos preguntas que hoy no se están respondiendo
+                  sobre el sistema universitario. Los datos están ahí. Falta construir
+                  las herramientas para hacerles las preguntas correctas.
+                </p>
+              </div>
+
+              <ul class="chips" role="list" aria-label="Stack en definición">
+                <li class="chips__item" data-i18n="projects.collab.chip">Stack en definición</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <span class="section__label" data-i18n="contact.label">05 — contacto</span>
+        <h2 class="section__title" id="contact-heading" data-i18n="contact.heading">Hablemos.</h2>
+
+        <div class="contact__grid">
+
+          <div class="contact__info reveal">
+            <p class="contact__desc" data-i18n-rich="contact.desc">
+              Busco incorporarme a un equipo donde el código resuelva problemas reales.
+              Disponible para trabajo <strong>remoto</strong> o <strong>presencial en Extremadura</strong>
+              (Cáceres / Mérida). Abierta a roles backend y full stack.
+            </p>
+
+            <p class="contact__cta-text" data-i18n="contact.cta.text">
+              ¿Tienes un proyecto que necesita backend sólido? ¿Un equipo que busca
+              alguien que ya sabe trabajar en producción? Escríbeme — sin compromiso.
+            </p>
+
+            <div class="availability" aria-label="Detalles de disponibilidad">
+              <header class="availability__header">
+                <span class="availability__dot" aria-hidden="true"></span>
+                <span class="availability__title" data-i18n="availability.title">Abierta a oportunidades</span>
+              </header>
+              <dl class="availability__list">
+                <div class="availability__row">
+                  <dt class="availability__key" data-i18n="availability.roles">Roles</dt>
+                  <dd class="availability__value" data-i18n="availability.roles.value">Backend · Full Stack</dd>
+                </div>
+                <div class="availability__row">
+                  <dt class="availability__key" data-i18n="availability.mode">Modalidad</dt>
+                  <dd class="availability__value" data-i18n="availability.mode.value">Remoto · Presencial Extremadura</dd>
+                </div>
+                <div class="availability__row">
+                  <dt class="availability__key" data-i18n="availability.when">Disponible</dt>
+                  <dd class="availability__value" data-i18n="availability.when.value">Inmediata</dd>
+                </div>
+              </dl>
+            </div>
+
+            <nav class="contact__links" aria-label="Canales de contacto">
+              <div class="contact__link contact__link--email">
+                <a href="mailto:reyescarmona.irene@gmail.com" class="contact__link-anchor" aria-label="Enviar email a Irene">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"></use></svg>
+                  <span>reyescarmona.irene@gmail.com</span>
+                </a>
+                <button type="button" class="contact__copy-btn" id="copy-email-btn" data-email="reyescarmona.irene@gmail.com" aria-label="Copiar email al portapapeles">
+                  <span class="contact__copy-text" data-i18n="contact.copy">Copiar</span>
+                  <svg class="icon contact__copy-icon" aria-hidden="true">
+                    <use href="assets/icons/sprite.svg#icon-check"></use>
+                  </svg>
+                </button>
+              </div>
+
+              <a href="https://linkedin.com/in/irene-reyes-carmona-designer-developer" class="contact__link" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-linkedin"></use></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/Irene-R-Carmona" class="contact__link" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de GitHub">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="assets/docs/irene-reyes-carmona-cv.pdf" class="contact__link" id="cv-download" download aria-label="Descargar CV en PDF">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-download"></use></svg>
+                <span data-i18n="contact.cv">Descargar CV (PDF)</span>
+              </a>
+            </nav>
+
+            <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+          </div>
+
+          <form class="contact__form reveal" id="contact-form" action="https://formspree.io/f/mvznekno" method="POST" aria-label="Formulario de contacto">
+
+            <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde portfolio">
+
+            <div class="form__group">
+              <label class="form__label" for="contact-name" data-i18n="form.name.label">Nombre</label>
+              <input class="form__input" type="text" id="contact-name" name="name" autocomplete="name" required data-i18n-placeholder="form.name.placeholder" placeholder="Tu nombre">
+              <p class="form__error" id="contact-name-error" role="alert" aria-live="assertive" hidden></p>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="contact-email" data-i18n="form.email.label">Email</label>
+              <input class="form__input" type="email" id="contact-email" name="email" autocomplete="email" required data-i18n-placeholder="form.email.placeholder" placeholder="tu@email.com">
+              <p class="form__error" id="contact-email-error" role="alert" aria-live="assertive" hidden></p>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="contact-message" data-i18n="form.message.label">Mensaje</label>
+              <textarea class="form__textarea" id="contact-message" name="message" required data-i18n-placeholder="form.message.placeholder" placeholder="Cuéntame en qué puedo ayudarte..."></textarea>
+              <p class="form__error" id="contact-message-error" role="alert" aria-live="assertive" hidden></p>
+            </div>
+
+            <button class="btn btn--primary form__submit" type="submit" id="form-submit" data-i18n="form.submit">Enviar mensaje</button>
+
+            <p class="form__note" data-i18n="form.note">Respondo en menos de 48h.</p>
+
+            <div class="form__status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <section class="colophon" aria-labelledby="colophon-heading">
+        <h2 class="colophon__heading" id="colophon-heading" data-i18n="colophon.heading">Sobre este portfolio</h2>
+        <p class="colophon__text" data-i18n="colophon.text">
+          Esta página es HTML, CSS y JavaScript vanilla. Sin frameworks, sin build step,
+          sin dependencias npm. Servida por NGINX en un contenedor Docker desplegado en Railway.
+        </p>
+        <p class="colophon__text" data-i18n="colophon.text2">
+          Para un sitio estático de una sola página, un framework añade complejidad sin beneficio
+          real. Vanilla con buenas prácticas es más rápido, más mantenible y demuestra que entiendo
+          la plataforma web sin abstracciones.
+        </p>
+        <a href="https://github.com/Irene-R-Carmona/portfolio" class="colophon__link" target="_blank" rel="noopener noreferrer" aria-label="Ver código fuente del portfolio en GitHub">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
+          <span data-i18n="colophon.link">Ver código del portfolio</span>
+        </a>
+      </section>
+
+      <div class="footer__inner">
+        <p class="footer__credit">
+          <span class="footer__copy">©</span>
+          <span id="footer-year">2026</span>
+          <span class="footer__credit-name">Irene Reyes Carmona</span>
+          <span class="footer__credit-sep" aria-hidden="true">·</span>
+          <span data-i18n="footer.crafted">Diseñado y codificado a mano</span>
+        </p>
+        <p class="footer__stack">HTML · CSS · JS vanilla · Docker · Railway</p>
+        <nav class="footer__social" aria-label="Redes sociales">
+          <a href="https://github.com/Irene-R-Carmona" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Irene Reyes Carmona">
+            <svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
+          </a>
+          <a href="https://linkedin.com/in/irene-reyes-carmona-designer-developer" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Irene Reyes Carmona">
+            <svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-linkedin"></use></svg>
+          </a>
+          <a href="mailto:reyescarmona.irene@gmail.com" class="footer__social-link" aria-label="Email de Irene Reyes Carmona">
+            <svg class="icon icon--lg" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"></use></svg>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+
+</html>
