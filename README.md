@@ -24,8 +24,9 @@ portfolio/
 ├── .dockerignore              # Files excluded from Docker build context
 ├── .gitignore                 # Files excluded from Git
 ├── Dockerfile                 # Production image (nginx-unprivileged:mainline-alpine)
-├── nginx.conf                 # NGINX server block (gzip, cache, CSP, HSTS)
-├── LICENSE                    # MIT
+├── nginx.conf                 # NGINX server block (gzip, cache, security headers)
+├── railway.toml               # Railway config: edge HTTP headers
+├── LICENSE                    # Custom — see file
 ├── README.md                  # This file
 │
 └── public/                    # Document root served by NGINX
