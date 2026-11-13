@@ -200,26 +200,6 @@
       </div>
     </section>
 
-    <section class="section section--compact" id="now" aria-labelledby="now-heading">
-      <div class="container">
-        <div class="now reveal">
-          <header class="now__header">
-            <span class="now__label" data-i18n="now.label">Ahora</span>
-            <time class="now__updated" id="now-updated" data-i18n="now.updated">
-              Actualizado Jun 2026
-            </time>
-          </header>
-          <h2 class="sr-only" id="now-heading">Actividad actual</h2>
-          <ul class="now__list" role="list">
-            <li class="now__item" data-i18n="now.item1">Recién terminada la formación dual en Viewnext (Jun 2026)</li>
-            <li class="now__item" data-i18n="now.item2">Buscando incorporación en equipos donde el código resuelva problemas reales</li>
-            <li class="now__item" data-i18n="now.item3">Profundizando en arquitecturas distribuidas y patrones de microservicios</li>
-            <li class="now__item" data-i18n="now.item4">Trazando las bases de un proyecto colaborativo con compañeros</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <span class="section__label" data-i18n="about.label">01 — sobre mí</span>
@@ -640,13 +620,12 @@
             <div class="project-card__body">
               <header class="project-card__header">
                 <h3 class="project-card__title">Komorebi Café</h3>
-                <span class="project-card__status project-card__status--live" data-i18n="projects.status.live">● live</span>
               </header>
 
               <p class="project-card__desc" data-i18n="projects.komorebi.desc">
                 Plataforma full-stack para la gestión operativa de una cadena ficticia de catorce cafés
                 de temática japonesa. Framework MVC propio en PHP 8.4 sin Laravel ni Symfony,
-                Kitchen Display System en tiempo real vía SSE, RBAC con 7 roles y despliegue real en Railway.
+                Kitchen Display System en tiempo real vía SSE, RBAC con 7 roles y desplegado en Railway.
               </p>
 
               <p class="project-card__metrics" data-i18n="projects.komorebi.metrics">
@@ -679,44 +658,7 @@
                   <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-github"></use></svg>
                   <span data-i18n="projects.link.repo">Repositorio</span>
                 </a>
-                <a href="https://komorebi.up.railway.app/" class="project-card__link" target="_blank" rel="noopener noreferrer" aria-label="Ver demo en vivo de Komorebi Café">
-                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-external"></use></svg>
-                  <span data-i18n="projects.link.demo">Demo en vivo</span>
-                </a>
               </footer>
-            </div>
-          </article>
-
-          <article class="project-card reveal" aria-label="Proyecto colaborativo en fase de diseño">
-            <div class="project-card__accent" aria-hidden="true"></div>
-            <div class="project-card__body">
-              <header class="project-card__header">
-                <h3 class="project-card__title" data-i18n="projects.collab.title">Plataforma de análisis académico</h3>
-                <span class="project-card__status project-card__status--wip" data-i18n="projects.collab.status">● en diseño</span>
-              </header>
-
-              <p class="project-card__desc" data-i18n="projects.collab.desc">
-                Explorando con dos compañeros la viabilidad de una plataforma de análisis
-                académico universitario sobre fuentes de datos públicos. Proyecto en fase
-                temprana: investigación previa completada, alcance en definición.
-              </p>
-
-              <p class="project-card__metrics" data-i18n="projects.collab.metrics">
-                3 personas · 27.000+ registros de asignaturas · series desde 2008
-              </p>
-
-              <div class="project-card__challenge">
-                <strong data-i18n="projects.collab.challenge.label">— Lo que estamos explorando</strong>
-                <p data-i18n="projects.collab.challenge">
-                  Responder con datos abiertos preguntas que hoy no se están respondiendo
-                  sobre el sistema universitario. Los datos están ahí. Falta construir
-                  las herramientas para hacerles las preguntas correctas.
-                </p>
-              </div>
-
-              <ul class="chips" role="list" aria-label="Stack en definición">
-                <li class="chips__item" data-i18n="projects.collab.chip">Stack en definición</li>
-              </ul>
             </div>
           </article>
 
